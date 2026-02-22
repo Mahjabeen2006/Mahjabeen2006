@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mahjabeen</h1>
-<h3 align="center">B.E. in AIML | Machine Learning & LLM Enthusiast | JavaScript Developer</h3>
+<h3 align="center">B.E. in AIML | Artificial Intelligence & Machine Learning Enthusiast | JavaScript Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=9D4EDD&center=true&vCenter=true&width=600&lines=Building+AI+Solutions;Learning+ML%2C+LLMs+%26+JavaScript;Open+Source+Contributor;Aspiring+GSoC+2026+Participant" />
@@ -45,26 +45,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
 </p>
 
----
-
-## 🌐 Top Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 📫 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-</p>
 
 <!--
 **Mahjabeen2006/Mahjabeen2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
